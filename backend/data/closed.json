@@ -1,6 +1,21 @@
 {
   "closed_positions": [
     {
+      "ticker": "GKOS",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-16",
+      "entry_price": 250.89,
+      "exit_price": 253.3989,
+      "pnl_pct": 1.0,
+      "pnl_dollars": 50.0,
+      "hold_days": 6.0,
+      "exit_reason": "Stop Loss Hit",
+      "market_cap": "Small",
+      "sector": "Health Care",
+      "ml_confidence": "LOW",
+      "risk_reward": 1.63
+    },
+    {
       "ticker": "SHO",
       "entry_date": "2026-11-07",
       "exit_date": "2026-12-15",
@@ -218657,11 +218672,11 @@
     }
   ],
   "performance": {
-    "total_trades": 14577,
-    "winners": 6188,
+    "total_trades": 14578,
+    "winners": 6189,
     "losers": 8389,
     "win_rate": 42.5,
-    "total_pnl_dollars": -162391.53,
+    "total_pnl_dollars": -162341.53,
     "avg_pnl_pct": -0.2,
     "avg_win_pct": 1.68,
     "avg_loss_pct": -1.59,
