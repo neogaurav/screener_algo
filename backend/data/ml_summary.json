@@ -365,20 +365,6 @@
       "sector": "Industrials"
     },
     {
-      "ticker": "CACI",
-      "entry_date": "2026-12-16",
-      "current_price": 725.99,
-      "entry_price": 690.33,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 25.4,
-      "ml_expected_pnl": -0.76,
-      "rsi": 57.22,
-      "adx": 48.23,
-      "rs_vs_spy": 15.88,
-      "market_cap": "Mid",
-      "sector": "Industrials"
-    },
-    {
       "ticker": "SBRA",
       "entry_date": "2026-12-17",
       "current_price": 21.92,
@@ -391,20 +377,6 @@
       "rs_vs_spy": 12.12,
       "market_cap": "Mid",
       "sector": "Real Estate"
-    },
-    {
-      "ticker": "SONO",
-      "entry_date": "2026-12-17",
-      "current_price": 20.9,
-      "entry_price": 19.72,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 32.4,
-      "ml_expected_pnl": -0.17,
-      "rsi": 57.57,
-      "adx": 26.15,
-      "rs_vs_spy": 17.41,
-      "market_cap": "Small",
-      "sector": "Consumer Discretionary"
     },
     {
       "ticker": "DLTR",
@@ -559,20 +531,6 @@
       "rs_vs_spy": 5.38,
       "market_cap": "Small",
       "sector": "Energy"
-    },
-    {
-      "ticker": "TRUP",
-      "entry_date": "2026-12-18",
-      "current_price": 40.39,
-      "entry_price": 38.4,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 55.8,
-      "ml_expected_pnl": -0.17,
-      "rsi": 58.04,
-      "adx": 25.94,
-      "rs_vs_spy": 4.16,
-      "market_cap": "Small",
-      "sector": "Financials"
     },
     {
       "ticker": "DIS",
@@ -743,20 +701,6 @@
       "sector": "Real Estate"
     },
     {
-      "ticker": "EXLS",
-      "entry_date": "2026-12-21",
-      "current_price": 44.4,
-      "entry_price": 44.4,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 39.1,
-      "ml_expected_pnl": -0.17,
-      "rsi": 54.17,
-      "adx": 20.59,
-      "rs_vs_spy": 0.04,
-      "market_cap": "Mid",
-      "sector": "Industrials"
-    },
-    {
       "ticker": "LQDA",
       "entry_date": "2026-12-21",
       "current_price": 64.41,
@@ -923,14 +867,14 @@
       "avg_pnl_pct": 0.36
     },
     "LOW": {
-      "count": 12338,
-      "avg_win_rate": 42.2,
+      "count": 12341,
+      "avg_win_rate": 42.3,
       "avg_pnl_pct": -0.25
     }
   },
   "model_info": {
-    "last_trained": "2026-12-21 21:29:00",
+    "last_trained": "2026-12-22 02:17:01",
     "is_trained": true
   },
-  "last_updated": "2026-12-21T21:29:03.477338Z"
+  "last_updated": "2026-12-22T02:17:05.868288Z"
 }
