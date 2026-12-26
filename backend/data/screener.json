@@ -1,83 +1,8 @@
 {
   "new_setups": [
     {
-      "ticker": "ROIV",
-      "entry_date": "2026-12-25",
-      "entry_price": 43.62,
-      "current_price": 43.61,
-      "stop_loss": 40.67,
-      "fib_target": 51.69,
-      "risk_reward": 2.74,
-      "market_cap": "Large",
-      "sector": "Health Care",
-      "pullback_date": "2026-12-24",
-      "rsi": 55.48,
-      "adx": 40.26,
-      "demarker": 0.332,
-      "rs_vs_spy": -0.25,
-      "volume_ratio": 1.43,
-      "price_to_8ema_pct": 1.37,
-      "price_to_21ema_pct": 1.6,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 43.2,
-      "ml_expected_pnl": -0.16,
-      "insider_net": 0,
-      "hold_days": 0,
-      "has_ao_entry": true
-    },
-    {
-      "ticker": "LIVN",
-      "entry_date": "2026-12-25",
-      "entry_price": 96.04,
-      "current_price": 96.13,
-      "stop_loss": 91.57,
-      "fib_target": 103.54,
-      "risk_reward": 1.68,
-      "market_cap": "Mid",
-      "sector": "Health Care",
-      "pullback_date": "2026-12-24",
-      "rsi": 53.81,
-      "adx": 54.6,
-      "demarker": 0.541,
-      "rs_vs_spy": -1.51,
-      "volume_ratio": 0.96,
-      "price_to_8ema_pct": -0.6,
-      "price_to_21ema_pct": 0.16,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 44.2,
-      "ml_expected_pnl": -0.16,
-      "insider_net": 0,
-      "hold_days": 0,
-      "has_ao_entry": false
-    },
-    {
-      "ticker": "CACI",
-      "entry_date": "2026-12-25",
-      "entry_price": 705.56,
-      "current_price": 708.41,
-      "stop_loss": 666.68,
-      "fib_target": 781.7,
-      "risk_reward": 1.96,
-      "market_cap": "Mid",
-      "sector": "Industrials",
-      "pullback_date": "2026-12-24",
-      "rsi": 56.0,
-      "adx": 46.0,
-      "demarker": 0.413,
-      "rs_vs_spy": 10.34,
-      "volume_ratio": 1.0,
-      "price_to_8ema_pct": -1.04,
-      "price_to_21ema_pct": 1.26,
-      "ml_confidence": "LOW",
-      "ml_win_prob": 43.3,
-      "ml_expected_pnl": -0.17,
-      "insider_net": 0,
-      "hold_days": 0,
-      "has_ao_entry": false
-    },
-    {
       "ticker": "MRNA",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 250.86,
       "current_price": 250.85,
       "stop_loss": 206.42,
@@ -94,15 +19,15 @@
       "price_to_8ema_pct": 2.5,
       "price_to_21ema_pct": 4.84,
       "ml_confidence": "LOW",
-      "ml_win_prob": 41.0,
-      "ml_expected_pnl": -0.17,
+      "ml_win_prob": 40.5,
+      "ml_expected_pnl": -0.23,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "AXTA",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 37.7,
       "current_price": 37.69,
       "stop_loss": 35.93,
@@ -119,15 +44,15 @@
       "price_to_8ema_pct": 0.73,
       "price_to_21ema_pct": 1.21,
       "ml_confidence": "LOW",
-      "ml_win_prob": 39.1,
-      "ml_expected_pnl": -0.15,
+      "ml_win_prob": 35.9,
+      "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "LNG",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 314.6,
       "current_price": 314.17,
       "stop_loss": 296.29,
@@ -144,15 +69,15 @@
       "price_to_8ema_pct": 1.03,
       "price_to_21ema_pct": 1.32,
       "ml_confidence": "LOW",
-      "ml_win_prob": 40.0,
-      "ml_expected_pnl": -0.15,
+      "ml_win_prob": 32.0,
+      "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "CALY",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 17.11,
       "current_price": 17.14,
       "stop_loss": 15.96,
@@ -169,15 +94,15 @@
       "price_to_8ema_pct": 0.02,
       "price_to_21ema_pct": 0.28,
       "ml_confidence": "LOW",
-      "ml_win_prob": 38.3,
-      "ml_expected_pnl": -0.16,
+      "ml_win_prob": 32.9,
+      "ml_expected_pnl": -0.17,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "IR",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 85.41,
       "current_price": 85.57,
       "stop_loss": 79.59,
@@ -194,15 +119,15 @@
       "price_to_8ema_pct": 1.07,
       "price_to_21ema_pct": 1.27,
       "ml_confidence": "LOW",
-      "ml_win_prob": 39.6,
-      "ml_expected_pnl": -0.15,
+      "ml_win_prob": 32.0,
+      "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "ARLO",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 14.57,
       "current_price": 14.61,
       "stop_loss": 13.45,
@@ -219,7 +144,7 @@
       "price_to_8ema_pct": 0.03,
       "price_to_21ema_pct": 3.53,
       "ml_confidence": "LOW",
-      "ml_win_prob": 40.6,
+      "ml_win_prob": 34.6,
       "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
@@ -227,7 +152,7 @@
     },
     {
       "ticker": "MPWR",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 1435.27,
       "current_price": 1435.95,
       "stop_loss": 1267.08,
@@ -244,15 +169,15 @@
       "price_to_8ema_pct": -0.13,
       "price_to_21ema_pct": 3.33,
       "ml_confidence": "LOW",
-      "ml_win_prob": 40.2,
-      "ml_expected_pnl": -0.18,
+      "ml_win_prob": 38.0,
+      "ml_expected_pnl": -0.19,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "LQDA",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 65.15,
       "current_price": 65.11,
       "stop_loss": 59.24,
@@ -269,15 +194,15 @@
       "price_to_8ema_pct": 0.76,
       "price_to_21ema_pct": 4.62,
       "ml_confidence": "LOW",
-      "ml_win_prob": 45.5,
-      "ml_expected_pnl": -0.14,
+      "ml_win_prob": 38.3,
+      "ml_expected_pnl": -0.15,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "SPHR",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 138.67,
       "current_price": 139.49,
       "stop_loss": 124.76,
@@ -294,15 +219,15 @@
       "price_to_8ema_pct": 0.84,
       "price_to_21ema_pct": 1.63,
       "ml_confidence": "LOW",
-      "ml_win_prob": 38.0,
-      "ml_expected_pnl": -0.17,
+      "ml_win_prob": 33.2,
+      "ml_expected_pnl": -0.19,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "QNST",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 20.99,
       "current_price": 21.04,
       "stop_loss": 18.86,
@@ -319,15 +244,15 @@
       "price_to_8ema_pct": -0.13,
       "price_to_21ema_pct": 2.36,
       "ml_confidence": "LOW",
-      "ml_win_prob": 38.3,
-      "ml_expected_pnl": -0.17,
+      "ml_win_prob": 31.5,
+      "ml_expected_pnl": -0.19,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "RGLD",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 260.06,
       "current_price": 260.04,
       "stop_loss": 242.6,
@@ -344,15 +269,15 @@
       "price_to_8ema_pct": 1.05,
       "price_to_21ema_pct": 1.73,
       "ml_confidence": "LOW",
-      "ml_win_prob": 39.5,
-      "ml_expected_pnl": -0.15,
+      "ml_win_prob": 35.7,
+      "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": true
     },
     {
       "ticker": "PI",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 202.38,
       "current_price": 202.43,
       "stop_loss": 181.78,
@@ -369,15 +294,15 @@
       "price_to_8ema_pct": -0.3,
       "price_to_21ema_pct": 4.97,
       "ml_confidence": "LOW",
-      "ml_win_prob": 41.0,
-      "ml_expected_pnl": -0.17,
+      "ml_win_prob": 36.9,
+      "ml_expected_pnl": -0.18,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
     },
     {
       "ticker": "DCI",
-      "entry_date": "2026-12-25",
+      "entry_date": "2026-12-26",
       "entry_price": 87.94,
       "current_price": 88.01,
       "stop_loss": 82.64,
@@ -394,8 +319,8 @@
       "price_to_8ema_pct": 1.04,
       "price_to_21ema_pct": 1.41,
       "ml_confidence": "LOW",
-      "ml_win_prob": 39.8,
-      "ml_expected_pnl": -0.15,
+      "ml_win_prob": 32.5,
+      "ml_expected_pnl": -0.16,
       "insider_net": 0,
       "hold_days": 0,
       "has_ao_entry": false
@@ -424,7 +349,7 @@
       "ml_win_prob": 40.3,
       "ml_expected_pnl": 0.09,
       "insider_net": 0,
-      "hold_days": 234,
+      "hold_days": 235,
       "has_ao_entry": false
     },
     {
@@ -449,7 +374,7 @@
       "ml_win_prob": 42.4,
       "ml_expected_pnl": -0.46,
       "insider_net": 0,
-      "hold_days": 84,
+      "hold_days": 85,
       "has_ao_entry": false
     },
     {
@@ -474,7 +399,7 @@
       "ml_win_prob": 38.5,
       "ml_expected_pnl": -0.31,
       "insider_net": 0,
-      "hold_days": 84,
+      "hold_days": 85,
       "has_ao_entry": false
     },
     {
@@ -499,7 +424,7 @@
       "ml_win_prob": 30.0,
       "ml_expected_pnl": -0.05,
       "insider_net": 0,
-      "hold_days": 52,
+      "hold_days": 53,
       "has_ao_entry": true
     },
     {
@@ -524,7 +449,7 @@
       "ml_win_prob": 38.9,
       "ml_expected_pnl": -0.06,
       "insider_net": 0,
-      "hold_days": 52,
+      "hold_days": 53,
       "has_ao_entry": false
     },
     {
@@ -549,7 +474,7 @@
       "ml_win_prob": 45.4,
       "ml_expected_pnl": -0.35,
       "insider_net": 0,
-      "hold_days": 42,
+      "hold_days": 43,
       "has_ao_entry": false
     },
     {
@@ -574,7 +499,7 @@
       "ml_win_prob": 37.4,
       "ml_expected_pnl": -10.06,
       "insider_net": 0,
-      "hold_days": 38,
+      "hold_days": 39,
       "has_ao_entry": false
     },
     {
@@ -599,7 +524,7 @@
       "ml_win_prob": 36.8,
       "ml_expected_pnl": -1.05,
       "insider_net": 0,
-      "hold_days": 37,
+      "hold_days": 38,
       "has_ao_entry": true
     },
     {
@@ -624,7 +549,7 @@
       "ml_win_prob": 45.4,
       "ml_expected_pnl": -0.14,
       "insider_net": 0,
-      "hold_days": 23,
+      "hold_days": 24,
       "has_ao_entry": false
     },
     {
@@ -649,7 +574,7 @@
       "ml_win_prob": 24.8,
       "ml_expected_pnl": -0.16,
       "insider_net": 0,
-      "hold_days": 17,
+      "hold_days": 18,
       "has_ao_entry": false
     },
     {
@@ -674,7 +599,7 @@
       "ml_win_prob": 41.9,
       "ml_expected_pnl": -0.4,
       "insider_net": 0,
-      "hold_days": 14,
+      "hold_days": 15,
       "has_ao_entry": true
     },
     {
@@ -699,7 +624,7 @@
       "ml_win_prob": 39.3,
       "ml_expected_pnl": -0.4,
       "insider_net": 0,
-      "hold_days": 14,
+      "hold_days": 15,
       "has_ao_entry": false
     },
     {
@@ -724,7 +649,7 @@
       "ml_win_prob": 28.1,
       "ml_expected_pnl": -0.12,
       "insider_net": 0,
-      "hold_days": 14,
+      "hold_days": 15,
       "has_ao_entry": false
     },
     {
@@ -749,7 +674,7 @@
       "ml_win_prob": 22.9,
       "ml_expected_pnl": -0.18,
       "insider_net": 0,
-      "hold_days": 13,
+      "hold_days": 14,
       "has_ao_entry": false
     },
     {
@@ -774,7 +699,7 @@
       "ml_win_prob": 27.1,
       "ml_expected_pnl": -0.35,
       "insider_net": 0,
-      "hold_days": 13,
+      "hold_days": 14,
       "has_ao_entry": false
     },
     {
@@ -799,7 +724,7 @@
       "ml_win_prob": 44.5,
       "ml_expected_pnl": -0.18,
       "insider_net": 0,
-      "hold_days": 10,
+      "hold_days": 11,
       "has_ao_entry": false
     },
     {
@@ -824,7 +749,7 @@
       "ml_win_prob": 30.7,
       "ml_expected_pnl": -0.21,
       "insider_net": 0,
-      "hold_days": 10,
+      "hold_days": 11,
       "has_ao_entry": false
     },
     {
@@ -849,7 +774,7 @@
       "ml_win_prob": 36.0,
       "ml_expected_pnl": -0.18,
       "insider_net": 0,
-      "hold_days": 10,
+      "hold_days": 11,
       "has_ao_entry": false
     },
     {
@@ -874,7 +799,7 @@
       "ml_win_prob": 31.3,
       "ml_expected_pnl": -0.18,
       "insider_net": 0,
-      "hold_days": 9,
+      "hold_days": 10,
       "has_ao_entry": false
     },
     {
@@ -899,7 +824,7 @@
       "ml_win_prob": 26.2,
       "ml_expected_pnl": -0.19,
       "insider_net": 0,
-      "hold_days": 9,
+      "hold_days": 10,
       "has_ao_entry": true
     },
     {
@@ -924,7 +849,7 @@
       "ml_win_prob": 27.1,
       "ml_expected_pnl": -0.23,
       "insider_net": 0,
-      "hold_days": 9,
+      "hold_days": 10,
       "has_ao_entry": false
     },
     {
@@ -949,7 +874,7 @@
       "ml_win_prob": 24.6,
       "ml_expected_pnl": -0.2,
       "insider_net": 0,
-      "hold_days": 9,
+      "hold_days": 10,
       "has_ao_entry": false
     },
     {
@@ -974,7 +899,7 @@
       "ml_win_prob": 23.0,
       "ml_expected_pnl": -0.46,
       "insider_net": 0,
-      "hold_days": 9,
+      "hold_days": 10,
       "has_ao_entry": false
     },
     {
@@ -999,7 +924,7 @@
       "ml_win_prob": 31.6,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 8,
+      "hold_days": 9,
       "has_ao_entry": true
     },
     {
@@ -1024,7 +949,7 @@
       "ml_win_prob": 29.8,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 8,
+      "hold_days": 9,
       "has_ao_entry": false
     },
     {
@@ -1049,7 +974,7 @@
       "ml_win_prob": 34.8,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 8,
+      "hold_days": 9,
       "has_ao_entry": false
     },
     {
@@ -1074,7 +999,7 @@
       "ml_win_prob": 33.5,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 8,
+      "hold_days": 9,
       "has_ao_entry": false
     },
     {
@@ -1099,7 +1024,7 @@
       "ml_win_prob": 52.6,
       "ml_expected_pnl": -0.19,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": false
     },
     {
@@ -1124,7 +1049,7 @@
       "ml_win_prob": 56.7,
       "ml_expected_pnl": -0.19,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": true
     },
     {
@@ -1149,7 +1074,7 @@
       "ml_win_prob": 55.6,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": false
     },
     {
@@ -1174,7 +1099,7 @@
       "ml_win_prob": 42.1,
       "ml_expected_pnl": -0.15,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": false
     },
     {
@@ -1199,7 +1124,7 @@
       "ml_win_prob": 41.0,
       "ml_expected_pnl": -0.18,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": false
     },
     {
@@ -1224,7 +1149,7 @@
       "ml_win_prob": 40.5,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": false
     },
     {
@@ -1249,7 +1174,7 @@
       "ml_win_prob": 40.9,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 7,
+      "hold_days": 8,
       "has_ao_entry": true
     },
     {
@@ -1274,7 +1199,7 @@
       "ml_win_prob": 48.3,
       "ml_expected_pnl": -1.12,
       "insider_net": 0,
-      "hold_days": 3,
+      "hold_days": 4,
       "has_ao_entry": true
     },
     {
@@ -1299,7 +1224,7 @@
       "ml_win_prob": 45.5,
       "ml_expected_pnl": -0.16,
       "insider_net": 0,
-      "hold_days": 3,
+      "hold_days": 4,
       "has_ao_entry": false
     },
     {
@@ -1324,7 +1249,7 @@
       "ml_win_prob": 49.9,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 2,
+      "hold_days": 3,
       "has_ao_entry": false
     },
     {
@@ -1349,7 +1274,7 @@
       "ml_win_prob": 47.7,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 2,
+      "hold_days": 3,
       "has_ao_entry": true
     },
     {
@@ -1374,7 +1299,7 @@
       "ml_win_prob": 41.9,
       "ml_expected_pnl": -0.17,
       "insider_net": 0,
-      "hold_days": 2,
+      "hold_days": 3,
       "has_ao_entry": false
     },
     {
@@ -1399,7 +1324,7 @@
       "ml_win_prob": 49.9,
       "ml_expected_pnl": -0.14,
       "insider_net": 0,
-      "hold_days": 2,
+      "hold_days": 3,
       "has_ao_entry": false
     },
     {
@@ -1424,18 +1349,93 @@
       "ml_win_prob": 42.8,
       "ml_expected_pnl": -0.16,
       "insider_net": 0,
-      "hold_days": 2,
+      "hold_days": 3,
+      "has_ao_entry": false
+    },
+    {
+      "ticker": "ROIV",
+      "entry_date": "2026-12-25",
+      "entry_price": 43.62,
+      "current_price": 43.61,
+      "stop_loss": 40.67,
+      "fib_target": 51.69,
+      "risk_reward": 2.74,
+      "market_cap": "Large",
+      "sector": "Health Care",
+      "pullback_date": "2026-12-24",
+      "rsi": 55.48,
+      "adx": 40.26,
+      "demarker": 0.332,
+      "rs_vs_spy": -0.25,
+      "volume_ratio": 1.43,
+      "price_to_8ema_pct": 1.37,
+      "price_to_21ema_pct": 1.6,
+      "ml_confidence": "LOW",
+      "ml_win_prob": 43.2,
+      "ml_expected_pnl": -0.16,
+      "insider_net": 0,
+      "hold_days": 1,
+      "has_ao_entry": true
+    },
+    {
+      "ticker": "LIVN",
+      "entry_date": "2026-12-25",
+      "entry_price": 96.04,
+      "current_price": 96.13,
+      "stop_loss": 91.57,
+      "fib_target": 103.54,
+      "risk_reward": 1.68,
+      "market_cap": "Mid",
+      "sector": "Health Care",
+      "pullback_date": "2026-12-24",
+      "rsi": 53.81,
+      "adx": 54.6,
+      "demarker": 0.541,
+      "rs_vs_spy": -1.51,
+      "volume_ratio": 0.96,
+      "price_to_8ema_pct": -0.6,
+      "price_to_21ema_pct": 0.16,
+      "ml_confidence": "LOW",
+      "ml_win_prob": 44.2,
+      "ml_expected_pnl": -0.16,
+      "insider_net": 0,
+      "hold_days": 1,
+      "has_ao_entry": false
+    },
+    {
+      "ticker": "CACI",
+      "entry_date": "2026-12-25",
+      "entry_price": 705.56,
+      "current_price": 708.41,
+      "stop_loss": 666.68,
+      "fib_target": 781.7,
+      "risk_reward": 1.96,
+      "market_cap": "Mid",
+      "sector": "Industrials",
+      "pullback_date": "2026-12-24",
+      "rsi": 56.0,
+      "adx": 46.0,
+      "demarker": 0.413,
+      "rs_vs_spy": 10.34,
+      "volume_ratio": 1.0,
+      "price_to_8ema_pct": -1.04,
+      "price_to_21ema_pct": 1.26,
+      "ml_confidence": "LOW",
+      "ml_win_prob": 43.3,
+      "ml_expected_pnl": -0.17,
+      "insider_net": 0,
+      "hold_days": 1,
       "has_ao_entry": false
     }
   ],
   "summary": {
-    "new_count": 16,
-    "existing_count": 41,
+    "new_count": 13,
+    "existing_count": 44,
     "total_active": 57,
     "spy_price": 740.23,
     "spy_above_200sma": true,
     "spy_rsi": 57.5,
     "vix": 14.82
   },
-  "last_updated": "2026-12-25T19:13:09.106291Z"
+  "last_updated": "2026-12-26T00:21:34.533244Z"
 }
