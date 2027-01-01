@@ -1,6 +1,21 @@
 {
   "closed_positions": [
     {
+      "ticker": "LH",
+      "entry_date": "2026-12-11",
+      "exit_date": "2027-01-01",
+      "entry_price": 378.08,
+      "exit_price": 381.760009765625,
+      "pnl_pct": 0.97,
+      "pnl_dollars": 48.5,
+      "hold_days": 21.0,
+      "exit_reason": "Time Stop (No Progress)",
+      "market_cap": "Large",
+      "sector": "Health Care",
+      "ml_confidence": "LOW",
+      "risk_reward": 1.53
+    },
+    {
       "ticker": "CVNA",
       "entry_date": "2026-12-11",
       "exit_date": "2026-12-31",
@@ -224357,11 +224372,11 @@
     }
   ],
   "performance": {
-    "total_trades": 14957,
-    "winners": 6345,
+    "total_trades": 14958,
+    "winners": 6346,
     "losers": 8611,
     "win_rate": 42.4,
-    "total_pnl_dollars": -164957.14,
+    "total_pnl_dollars": -164908.64,
     "avg_pnl_pct": -0.2,
     "avg_win_pct": 1.67,
     "avg_loss_pct": -1.57,
